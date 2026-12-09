@@ -1,0 +1,42 @@
+{
+    "name": "smartcitystack/plugin-pedestrians-hystreet",
+    "description": "Hystreet v2 pedestrian counting source for SmartCityStack.",
+    "type": "library",
+    "keywords": [
+        "smartcitystack",
+        "smart-city",
+        "pedestrian-counts",
+        "hystreet",
+        "laravel"
+    ],
+    "homepage": "https://github.com/SmartCityStack/plugin-pedestrians-hystreet",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TaskForce Space",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/SmartCityStack/plugin-pedestrians-hystreet/issues",
+        "source": "https://github.com/SmartCityStack/plugin-pedestrians-hystreet"
+    },
+    "require": {
+        "php": "^8.5",
+        "illuminate/http": "^13.0",
+        "illuminate/support": "^13.0",
+        "nesbot/carbon": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SmartCityStack\\PedestriansHystreet\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SmartCityStack\\PedestriansHystreet\\HystreetServiceProvider"
+            ]
+        }
+    }
+}
